@@ -114,3 +114,9 @@ April 19th- progress on code... however long this takes (final step for code: ma
 5/8/19- Today we began to decorate our slice of pie with cherry colors. 
 
 5/9/19- Today we finished decorating our pi slice and now all we have to do is finish the code.
+
+5/17/19- This week we kept working on our code. 
+
+5/21/19- We made our pi function "headless" and all we need to do now is find an equation that will determine when the pie slice reaches its highest point in its flight.
+
+5/22/19- Today we wired a switch to our pi and the battery allowing the pi to be shut off when flipped. 
