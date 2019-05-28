@@ -59,9 +59,9 @@ April 19th- progress on code... however long this takes (final step for code: ma
 
 2/4/19- Today we began assembling the components on SolidWorks. We mated a header to the pi and worked on making a bonnet to use for the SolidWorks design.
 
-2/6/19- We continued working on the solidworks design and began working on the fritzing.
+2/6/19- We continued working on the SolidWorks design and began working on the fritzing.
 
-2/7/19- Finished the fritzing diagram and uploaded it to github. Continued working on the SolidWorks design while waiting for the bonnet to come.
+2/7/19- Finished the fritzing diagram and uploaded it to GitHub. Continued working on the SolidWorks design while waiting for the bonnet to come.
 
 2/8/19- We continued working on the SolidWorks design because the bonnet still hasn't come in yet.
 
@@ -120,3 +120,7 @@ April 19th- progress on code... however long this takes (final step for code: ma
 5/21/19- We made our pi function "headless" and all we need to do now is find an equation that will determine when the pie slice reaches its highest point in its flight.
 
 5/22/19- Today we wired a switch to our pi and the battery allowing the pi to be shut off when flipped. 
+
+5/23/19- Today we added another middle layer for the pi slice in, in order to accommodate the switch we previously added.
+
+
