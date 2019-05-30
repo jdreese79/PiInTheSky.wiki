@@ -123,4 +123,5 @@ April 19th- progress on code... however long this takes (final step for code: ma
 
 5/23/19- Today we added another middle layer for the pi slice in, in order to accommodate the switch we previously added.
 
+5/29/19- Today we added some things to our code that will record the acceleration data for our flight.
 
